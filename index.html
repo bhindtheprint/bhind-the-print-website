@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="B-Hind the Print, LLC is a veteran-owned custom embroidery and apparel business. Custom caps, beanies, hoodies, polos, jackets, blankets and towels.">
+  <meta name="theme-color" content="#090909">
+  <title>B-Hind the Print, LLC | Custom Embroidery</title>
+  <style>
+    :root { --red:#ed171f; --black:#090909; --ink:#171717; --white:#fff; --muted:#bdbdbd; }
+    * { box-sizing:border-box; }
+    html { scroll-behavior:smooth; }
+    body { margin:0; font-family:Arial, Helvetica, sans-serif; color:var(--white); background:var(--black); line-height:1.55; }
+    a { color:inherit; }
+    .wrap { width:min(1120px, calc(100% - 40px)); margin:auto; }
+    header { position:sticky; top:0; z-index:5; background:rgba(7,7,7,.96); border-bottom:1px solid #292929; backdrop-filter:blur(10px); }
+    .nav { min-height:76px; display:flex; align-items:center; justify-content:space-between; gap:20px; }
+    .brand { text-decoration:none; font-weight:900; font-size:1.35rem; letter-spacing:-.04em; }
+    .brand span { color:var(--red); }
+    nav { display:flex; gap:24px; align-items:center; }
+    nav a { text-decoration:none; color:#eee; font-size:.94rem; }
+    nav a:hover { color:var(--red); }
+    .button { display:inline-block; background:var(--red); color:white; text-decoration:none; font-weight:800; padding:13px 20px; border-radius:999px; border:2px solid var(--red); transition:.2s; }
+    .button:hover { background:transparent; color:white; }
+    .button.outline { background:transparent; border-color:#777; }
+    .button.outline:hover { border-color:var(--red); }
+    .hero { padding:82px 0 74px; background:radial-gradient(ellipse at 80% 30%, #3a090c 0, transparent 48%), linear-gradient(120deg,#080808,#151515); }
+    .hero-grid { display:grid; grid-template-columns:1.08fr .92fr; gap:52px; align-items:center; }
+    .eyebrow { color:#ff656b; text-transform:uppercase; letter-spacing:.17em; font-size:.78rem; font-weight:900; }
+    h1 { font-size:clamp(2.8rem,6vw,5.4rem); line-height:.98; letter-spacing:-.06em; margin:16px 0 22px; }
+    h1 span { color:var(--red); }
+    .hero p { color:#d2d2d2; font-size:1.12rem; max-width:590px; }
+    .actions { display:flex; flex-wrap:wrap; gap:12px; margin-top:28px; }
+    .hero-art { border:1px solid #333; border-radius:20px; overflow:hidden; box-shadow:0 20px 70px #000; transform:rotate(1deg); }
+    .hero-art img { width:100%; display:block; }
+    .trust { border-top:1px solid #252525; border-bottom:1px solid #252525; padding:17px 0; text-align:center; color:#eee; font-weight:800; letter-spacing:.1em; text-transform:uppercase; }
+    .trust span { color:var(--red); padding:0 9px; }
+    section { padding:76px 0; }
+    .section-head { max-width:680px; margin:0 auto 38px; text-align:center; }
+    .section-head h2 { font-size:clamp(2rem,4vw,3.2rem); line-height:1.05; margin:10px 0 12px; letter-spacing:-.04em; }
+    .section-head p { color:#bdbdbd; margin:0; }
+    .products { display:grid; grid-template-columns:repeat(5,1fr); gap:14px; }
+    .product { background:#151515; border:1px solid #303030; border-radius:15px; padding:22px 17px; min-height:190px; }
+    .product .symbol { width:44px; height:44px; display:grid; place-items:center; background:#31090c; color:#ff555c; border-radius:12px; font-size:1.35rem; margin-bottom:18px; }
+    .product h3 { margin:0 0 5px; font-size:1.08rem; }
+    .price { color:#ff6268; font-weight:900; font-size:1.12rem; }
+    .product p { color:#aaa; font-size:.88rem; margin:7px 0 0; }
+
+    .shirt-feature { background:#101010; border-top:1px solid #292929; border-bottom:1px solid #292929; }
+    .shirt-grid { display:grid; grid-template-columns:.9fr 1.1fr; gap:40px; align-items:center; }
+    .shirt-photo { max-width:430px; width:100%; margin:auto; border:1px solid #393939; border-radius:18px; overflow:hidden; box-shadow:0 18px 55px #000; }
+    .shirt-photo img { display:block; width:100%; height:auto; }
+    .shirt-copy h2 { font-size:clamp(2rem,4vw,3rem); line-height:1.05; margin:10px 0 14px; }
+    .shirt-copy p { color:#c5c5c5; }
+    @media (max-width:900px) { .shirt-grid { grid-template-columns:1fr; } }
+    .extras { background:#111; border-top:1px solid #292929; border-bottom:1px solid #292929; }
+    .extras-grid { display:grid; grid-template-columns:1fr 1fr; gap:28px; }
+    .extra-card { background:#191919; border:1px solid #333; padding:30px; border-radius:18px; }
+    .extra-card h3 { font-size:1.5rem; margin:0 0 10px; }
+    .extra-card p { color:#c2c2c2; margin:0; }
+    .extra-card strong { color:#ff6268; }
+    .note { color:#aaa; text-align:center; font-size:.9rem; margin:25px auto 0; max-width:850px; }
+    .about-grid { display:grid; grid-template-columns:.8fr 1.2fr; gap:45px; align-items:center; }
+    .stamp { border:2px solid var(--red); border-radius:18px; padding:34px; text-align:center; background:linear-gradient(145deg,#1a1a1a,#090909); }
+    .stamp .star { font-size:2.5rem; color:var(--red); }
+    .stamp strong { display:block; font-size:1.3rem; letter-spacing:.08em; }
+    .about h2 { font-size:clamp(2rem,4vw,3rem); margin:0 0 14px; line-height:1.05; }
+    .about p { color:#c5c5c5; }
+    .contact { background:linear-gradient(120deg,#2b080a,#0a0a0a 70%); }
+    .contact-panel { border:1px solid #573033; border-radius:22px; padding:40px; display:grid; grid-template-columns:1fr 1fr; gap:30px; align-items:center; }
+    .contact h2 { font-size:clamp(2rem,4vw,3.2rem); line-height:1.05; margin:8px 0 14px; }
+    .contact p { color:#d1c5c5; }
+    .details { display:grid; gap:14px; }
+    .detail { background:#0d0d0d; border:1px solid #333; border-radius:12px; padding:15px 18px; }
+    .detail small { display:block; color:#aaa; text-transform:uppercase; letter-spacing:.1em; font-weight:800; font-size:.7rem; }
+    .detail a { text-decoration:none; font-weight:800; overflow-wrap:anywhere; }
+    .detail a:hover { color:#ff6a70; }
+    footer { padding:25px 0; color:#999; font-size:.85rem; }
+    footer .wrap { display:flex; justify-content:space-between; gap:15px; flex-wrap:wrap; }
+    @media (max-width:900px) { .hero-grid,.about-grid { grid-template-columns:1fr; } .hero-art { max-width:540px; margin:auto; } .products { grid-template-columns:repeat(2,1fr); } .contact-panel { grid-template-columns:1fr; } }
+    @media (max-width:620px) { .nav { padding:13px 0; align-items:flex-start; flex-direction:column; } nav { gap:14px; flex-wrap:wrap; } nav a { font-size:.85rem; } .nav .button { display:none; } .hero { padding:58px 0; } section { padding:58px 0; } .products,.extras-grid { grid-template-columns:1fr; } .product { min-height:0; } .contact-panel { padding:25px; } }
+  </style>
+</head>
+<body>
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="#home">B-Hind <span>the print</span>, LLC</a>
+    <nav aria-label="Main navigation">
+      <a href="#products">Products</a><a href="#extras">More Services</a><a href="#about">About</a><a href="#contact">Contact</a>
+    </nav>
+    <a class="button" href="mailto:bhindtheprint23@gmail.com?subject=Custom%20embroidery%20quote">Get a Quote</a>
+  </div>
+</header>
+
+<main>
+  <section class="hero" id="home">
+    <div class="wrap hero-grid">
+      <div>
+        <div class="eyebrow">Veteran-owned • Custom embroidery</div>
+        <h1>Make it yours.<br><span>Stitch by stitch.</span></h1>
+        <p>Custom and personalized embroidery for apparel, gifts, and everyday essentials. Tell us what you have in mind and let’s bring your design to life.</p>
+        <div class="actions">
+          <a class="button" href="mailto:bhindtheprint23@gmail.com?subject=Custom%20embroidery%20quote">Request a Quote</a>
+          <a class="button outline" href="tel:+19842743014">Call 984-274-3014</a>
+        </div>
+      </div>
+      <div class="hero-art"><img src="business-flyer.jpg" alt="B-Hind the Print business flyer showing custom embroidered apparel and products"></div>
+    </div>
+  </section>
+
+  <div class="trust">Veteran Owned Company <span>★</span> Ronnie &amp; Kristy Padgett <span>★</span> Custom Made</div>
+
+  <section id="products">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="eyebrow">Made personal</div>
+        <h2>Custom apparel</h2>
+        <p>Bulk-order starting prices below include the garment and the left-chest/front design where noted.</p>
+      </div>
+      <div class="products">
+        <article class="product"><div class="symbol">♧</div><h3>Caps</h3><div class="price">Starting at $22</div><p>Richardson caps</p></article>
+        <article class="product"><div class="symbol">◉</div><h3>Beanies</h3><div class="price">Starting at $15</div><p>Personalized embroidery</p></article>
+        <article class="product"><div class="symbol">▣</div><h3>Hoodies</h3><div class="price">Starting at $25</div><p>Left-chest front design</p></article>
+        <article class="product"><div class="symbol">▤</div><h3>Polos</h3><div class="price">Starting at $23</div><p>Richardson • left-chest front design</p></article>
+        <article class="product"><div class="symbol">▥</div><h3>Jackets &amp; Vests</h3><div class="price">Starting at $25</div><p>Lightweight styles; price depends on style, size, and lettering</p></article>
+      </div>
+      <p class="note">Prices shown are bulk-order starting prices. Individual-order prices may differ. Final pricing may vary by garment style, size, and lettering.</p>
+    </div>
+  </section>
+
+
+  <section class="shirt-feature" id="custom-shirt">
+    <div class="wrap shirt-grid">
+      <div class="shirt-photo">
+        <img src="branded-black-shirt.jpg" alt="Black shirt embroidered with the B-Hind The Print, LLC business name in red and white">
+      </div>
+      <div class="shirt-copy">
+        <div class="eyebrow">Wear your brand</div>
+        <h2>Put your name on it.</h2>
+        <p>Showcasing a black shirt with <strong>B-Hind The Print, LLC</strong> embroidered across the chest in the business colors. This branded shirt gives customers an example of personalized apparel.</p>
+        <a class="button" href="mailto:bhindtheprint23@gmail.com?subject=Branded%20B-Hind%20shirt%20inquiry">Ask About Custom Shirts</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="extras" id="extras">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="eyebrow">A little extra</div>
+        <h2>More ways to personalize</h2>
+        <p>Custom details make thoughtful gifts, team gear, and keepsakes.</p>
+      </div>
+      <div class="extras-grid">
+        <div class="extra-card"><h3>Blankets &amp; Towels</h3><p>Customized and personalized <strong>blankets, towels, and hand towels</strong>, plus other embroidered items.</p></div>
+        <div class="extra-card"><h3>Heat Press</h3><p>We also offer <strong>heat-press services</strong> for a different price. Contact us with your idea for details.</p></div>
+      </div>
+      <p class="note">Have another embroidery project in mind? Reach out and ask us about it.</p>
+    </div>
+  </section>
+
+  <section class="about" id="about">
+    <div class="wrap about-grid">
+      <div class="stamp"><div class="star">★ ★ ★</div><strong>VETERAN OWNED</strong><div class="star">★ ★ ★</div><p>Small business • Personalized service</p></div>
+      <div>
+        <div class="eyebrow">Meet the owners</div>
+        <h2>Ronnie &amp; Kristy Padgett</h2>
+        <p>B-Hind the Print, LLC is a veteran-owned business offering custom embroidery and personalized items. Whether you need apparel for a group or a one-of-a-kind gift, we’d love to hear what you’re looking for.</p>
+        <a class="button" href="mailto:bhindtheprint23@gmail.com?subject=Tell%20me%20about%20your%20custom%20project">Let’s Talk About Your Project</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="contact" id="contact">
+    <div class="wrap contact-panel">
+      <div>
+        <div class="eyebrow">Let’s get stitching</div>
+        <h2>Have an idea?<br>Let’s make it happen.</h2>
+        <p>Contact us for a quote, pricing details, or questions about a custom order. Please include the item, quantity, sizes, and design idea if you have them.</p>
+        <a class="button" href="mailto:bhindtheprint23@gmail.com?subject=Custom%20order%20inquiry">Email Us Today</a>
+      </div>
+      <div class="details">
+        <div class="detail"><small>Call or text</small><a href="tel:+19842743014">984-274-3014</a></div>
+        <div class="detail"><small>Email</small><a href="mailto:bhindtheprint23@gmail.com">bhindtheprint23@gmail.com</a></div>
+        <div class="detail"><small>Owners</small><strong>Ronnie and Kristy Padgett</strong></div>
+      </div>
+    </div>
+  </section>
+</main>
+<footer><div class="wrap"><span>© <span id="year">2026</span> B-Hind the Print, LLC. All rights reserved.</span><span>Veteran-owned • Custom embroidery &amp; personalized products</span></div></footer>
+</body>
+</html>
